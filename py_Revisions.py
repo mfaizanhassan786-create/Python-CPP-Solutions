@@ -116,3 +116,32 @@
 #         break
 #     else:
 #         print("Attempted 3 times and failed.")
+
+## Nested loop:
+
+# for x in range(5):
+#     for y in range(3):
+#         print(f"({x},{y})")
+
+
+# for x in range(5):
+#     print(type(x))
+
+## Iterables:
+# for x in "Python":
+#     print(x)
+
+# for y in [1, 2, 3, 4, 5]:
+#     print(y)
+
+## While Loop:
+
+# num = 100
+# while num > 0:
+#     print(num)
+#     num //= 2
+
+# cmd = None ## cmd = ""
+# while cmd != "quite":
+#     cmd = input(">")
+#     print("ECHO ", cmd)
