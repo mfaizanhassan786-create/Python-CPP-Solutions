@@ -145,3 +145,31 @@
 # while cmd != "quite":
 #     cmd = input(">")
 #     print("ECHO ", cmd)
+
+
+## Functions:
+
+# def greet(first_name, last_name):
+#     print(f"Hi! {first_name} {last_name}")
+#     print("Welcome to here!")
+# greet("Faizan", "Hassan")
+
+## Types of Functions:
+
+## 1. Perform a task
+## 2. Return a value
+
+
+# def get_greeing(name):
+#     return f"Hi {name}"
+
+# msg = get_greeing("Faizan")
+# file = open("conter.txt", "w")
+# file.write(msg)
+# print(msg)
+# print()
+# print(file)
+
+def mul(*Numbers):
+    print(Numbers)
+mul(2, 3, 4, 5)
