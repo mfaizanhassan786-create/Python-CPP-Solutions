@@ -1,13 +1,14 @@
 ## variables:
 
-x = 1
-y = 2
+# x = 1
+# y = 2
 # #String:
 
-print(x ,"and", y)
-msg  = """ I am a student and I am 
-learn the python and I am the student of the 
-AI """
+# print(x ,"and", y)
+# msg  = """ I am a student and I am 
+# learn the python and I am the student of the 
+# AI """
+
 # #Output:
 
 # print(msg)
@@ -33,9 +34,9 @@ AI """
 
 # print(f"My name is {name} and I am {age} years old.")
 
-## upper()
+## String Methods:
 
-line = "Python is the Programming language."
+# line = "Python is the Programming language."
 # print(line.upper())
 # print(line.lower())
 # print(line.title())
@@ -45,3 +46,10 @@ line = "Python is the Programming language."
 # print(line.replace("the", "a"))
 # print("Pro" in line)
 # print("Swift" in line )
+
+# Numbers and Operators:
+
+a = 12
+b = 1.2
+c = 3 + 4j
+print(c) 
