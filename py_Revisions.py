@@ -96,3 +96,23 @@
 ## or and not 
 
 ## Chaining Comparison operator:
+
+# age = 22
+# if 18 <= age <= 60:
+#     print("Eligible!")
+
+## Loops:
+
+# for Numbers in range(1, 10, 2):
+#     print("Attempt",  Numbers ,Numbers * "." )
+
+## For.. else:
+
+# successful = True  
+# for Numbers in range(3):
+#     print("Attempt")
+#     if successful:
+#         print("Successful")
+#         break
+#     else:
+#         print("Attempted 3 times and failed.")
