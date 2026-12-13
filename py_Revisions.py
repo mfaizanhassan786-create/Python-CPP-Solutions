@@ -1,0 +1,47 @@
+## variables:
+
+x = 1
+y = 2
+# #String:
+
+print(x ,"and", y)
+msg  = """ I am a student and I am 
+learn the python and I am the student of the 
+AI """
+# #Output:
+
+# print(msg)
+# #len() Function:
+
+# print(len(msg))
+
+## Indexing:
+
+# print(msg[0:10])
+# print(msg[10:-1])
+
+## Escape Sequance:
+ 
+# course = "Python \"is  Pragraming"
+# print(course)
+# next = "Python \\ is  Pragraming"
+# print(next)
+
+# #f-String:
+# name = "Ali"
+# age = 20
+
+# print(f"My name is {name} and I am {age} years old.")
+
+## upper()
+
+line = "Python is the Programming language."
+# print(line.upper())
+# print(line.lower())
+# print(line.title())
+# print(line.rstrip())
+# print(line.lstrip())
+# print(line.find("Pro"))
+# print(line.replace("the", "a"))
+# print("Pro" in line)
+# print("Swift" in line )
