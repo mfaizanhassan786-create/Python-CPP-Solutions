@@ -71,3 +71,22 @@
 ## Comparison Operators:
 # ------------------
 
+## Conditional Statements:
+
+# temp = float(input("Enter the Temperature:"))
+
+# if temp > 30 :
+#     print("It's Warm")
+#     print("Drink the water")
+# elif temp > 20:
+#     print("Its a nice day.")
+# else:
+#     print("Its cold.")
+# print("Done!")
+
+ 
+ ## Ternary Operator:
+
+age = int(input("Enter your age:"))
+msg = "Eligible!" if age >= 18 else "Not Eligible!"
+print(msg)
