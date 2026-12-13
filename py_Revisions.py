@@ -87,6 +87,12 @@
  
  ## Ternary Operator:
 
-age = int(input("Enter your age:"))
-msg = "Eligible!" if age >= 18 else "Not Eligible!"
-print(msg)
+# age = int(input("Enter your age:"))
+# msg = "Eligible!" if age >= 18 else "Not Eligible!"
+# print(msg)
+
+## Logical Operator:
+
+## or and not 
+
+## Chaining Comparison operator:
