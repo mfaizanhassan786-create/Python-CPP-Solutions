@@ -47,9 +47,12 @@
 # print("Pro" in line)
 # print("Swift" in line )
 
-# Numbers and Operators:
+# # Numbers and Operators:
 
-a = 12
-b = 1.2
-c = 3 + 4j
-print(c) 
+# a = 12
+# b = 1.2
+# c = 3 + 4j
+# print(c) 
+## + - / * ** // % etc
+
+  
