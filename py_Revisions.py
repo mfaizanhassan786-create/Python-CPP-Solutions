@@ -170,6 +170,6 @@
 # print()
 # print(file)
 
-def mul(*Numbers):
-    print(Numbers)
-mul(2, 3, 4, 5)
+# def mul(*Numbers):
+#     print(Numbers)
+# mul(2, 3, 4, 5)
