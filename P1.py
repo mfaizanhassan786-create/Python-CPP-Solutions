@@ -55,23 +55,30 @@
 
 ## Take marks of five subjects, calculate total marks, obtained marks, and percentage.
 
-# total = float(input("Enter your total Marks:"))
-# for num in range (5):
-#     x = float(input(f"Enter Your Subject{num}:"))
-# sum = sum + x
-# print(f"Total Obtained Marks is {sum}")
-# total = float(input("Enter your total Marks:"))
-# percentage = sum/total
-# print(f"Your Percentage is {percentage}:")
-# print("Thank You Very Much!")
-
 num_subjects = 5
-marks_per_subject = int(input("Enter Your Marks per Subject:"))
+
+while True:
+    try:
+        marks_per_subject = int(input("Enter Your Marks per Subject: "))
+        if marks_per_subject > 0:
+            break
+        print("Marks per subject must be greater than 0! Please try again.")
+    except ValueError:
+        print("Invalid input! Please enter a whole number.")
+
 obtained_marks = 0.0
 
 for i in range(1, num_subjects + 1):
-    score = float(input(f"Enter marks for Subject {i} (out of {marks_per_subject}): "))
-    obtained_marks += score
+    while True:
+        try:
+            score = float(input(f"Enter marks for Subject {i} (out of {marks_per_subject}): "))
+            if 0 <= score <= marks_per_subject:
+                obtained_marks += score
+                break
+            else:
+                print(f"Your Subject no.{i} Marks are incorrect! Please enter marks between 0 and {marks_per_subject}.")
+        except ValueError:
+            print("Invalid input! Please enter a valid number.")
 
 total_marks = num_subjects * marks_per_subject
 percentage = (obtained_marks / total_marks) * 100
