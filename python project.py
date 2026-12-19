@@ -334,7 +334,7 @@ def find_transfer_chain(start_aid, end_aid):
     return None
 
 
-#Test / Demo
+# Test / Demo
 
 def run_demo():
     print("=== Functional Bank Ledger Demo ===\n")
@@ -394,5 +394,148 @@ def run_demo():
     print(audit_report())
 
 
-#Entry
-run_demo()
+def read_integer(prompt):
+    """Read an integer from the user, repeating until the input is valid."""
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("Please enter a whole number.")
+
+
+def read_amount(prompt, allow_zero=False):
+    """Read a valid amount from the user."""
+    while True:
+        try:
+            amount = float(input(prompt))
+        except ValueError:
+            print("Please enter a number.")
+            continue
+
+        if allow_zero and amount == 0:
+            return amount
+        ok, message = validate_amount(amount)
+        if ok:
+            return amount
+        print(f"Invalid amount: {message}.")
+
+
+def run_interactive():
+    """Run the bank ledger menu and accept operations from the user."""
+    actions = {
+        "1": "Create account",
+        "2": "Deposit",
+        "3": "Withdraw",
+        "4": "Transfer",
+        "5": "Check balance",
+        "6": "List accounts",
+        "7": "Transaction history",
+        "8": "Freeze account",
+        "9": "Unfreeze account",
+        "10": "Reverse transaction",
+        "11": "Account summary",
+        "12": "Find transfer chain",
+        "13": "Show audit log",
+        "0": "Exit",
+    }
+
+    print("=== Bank Ledger ===")
+    while True:
+        print("\n" + "\n".join(f"{key}. {label}" for key, label in actions.items()))
+        choice = input("Choose an option: ").strip()
+        if choice == "0":
+            print("Goodbye.")
+            break
+        if choice not in actions:
+            print("Please choose a listed option.")
+            continue
+
+        if choice == "1":
+            name = input("Account holder name: ")
+            initial_balance = read_amount("Initial balance (enter 0 for none): ", allow_zero=True)
+            aid, message = create_account(name, initial_balance)
+            if aid is None:
+                print(f"Could not create account: {message}.")
+            else:
+                print(f"Account created. ID: {aid}.")
+        elif choice in ("2", "3"):
+            aid = read_integer("Account ID: ")
+            amount = read_amount("Amount: ")
+            result, message = deposit(aid, amount) if choice == "2" else withdraw(aid, amount)
+            if result is None:
+                print(f"Operation failed: {message}.")
+            else:
+                print(f"Transaction completed. ID: {result}.")
+        elif choice == "4":
+            from_aid = read_integer("Source account ID: ")
+            to_aid = read_integer("Destination account ID: ")
+            amount = read_amount("Amount to transfer: ")
+            tid, message = transfer(from_aid, to_aid, amount)
+            if tid is None:
+                print(f"Transfer failed: {message}.")
+            else:
+                print(f"Transfer completed. Transaction ID: {tid}.")
+        elif choice == "5":
+            aid = read_integer("Account ID: ")
+            balance, message = get_balance(aid)
+            print(f"Balance: {balance}" if balance is not None else f"Could not check balance: {message}.")
+        elif choice == "6":
+            accounts = list_accounts()
+            if not accounts:
+                print("There are no accounts yet.")
+            for account in accounts:
+                status = "frozen" if account["frozen"] else "active"
+                print(f"ID {account['id']}: {account['name']} | balance={account['balance']} | {status}")
+        elif choice == "7":
+            aid = read_integer("Account ID (enter 0 for all accounts): ")
+            history = transaction_history(None if aid == 0 else aid)
+            if history:
+                for transaction in history:
+                    print(transaction)
+            else:
+                print("No transactions found.")
+        elif choice in ("8", "9"):
+            aid = read_integer("Account ID: ")
+            result, message = freeze_account(aid) if choice == "8" else unfreeze_account(aid)
+            if result:
+                print("Account frozen." if choice == "8" else "Account unfrozen.")
+            else:
+                print(f"Operation failed: {message}.")
+        elif choice == "10":
+            tid = read_integer("Transaction ID to reverse: ")
+            reversal_id, message = reverse_transaction(tid)
+            if reversal_id is None:
+                print(f"Could not reverse transaction: {message}.")
+            else:
+                print(f"Transaction reversed. Reversal ID: {reversal_id}.")
+        elif choice == "11":
+            aid = read_integer("Account ID: ")
+            summary = account_summary(aid)
+            if summary is None:
+                print("Account not found.")
+            else:
+                print(summary)
+        elif choice == "12":
+            start_aid = read_integer("Starting account ID: ")
+            end_aid = read_integer("Destination account ID: ")
+            chain = find_transfer_chain(start_aid, end_aid)
+            if chain is None:
+                print("Account not found.")
+            elif not chain:
+                if start_aid == end_aid:
+                    print("The start and destination accounts are the same.")
+                else:
+                    print("No transfer chain found.")
+            else:
+                for step in chain:
+                    print(f"{step[0]} -> {step[1]} (transaction={step[2]}, amount={step[3]})")
+        elif choice == "13":
+            report = audit_report()
+            print(report if report else "The audit log is empty.")
+
+
+if __name__ == "__main__":
+    try:
+        run_interactive()
+    except EOFError:
+        print("\nInput ended. Goodbye.")
