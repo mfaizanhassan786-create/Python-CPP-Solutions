@@ -24,3 +24,30 @@
 
 ## Take two numbers from the user and calculate their sum.
 
+# n1 = float(input("Enter the First Number:"))
+# n2 = float(input("Enter the Second Number:"))
+# print(n1+n2)
+
+## Take length and width from the user and calculate the area.
+
+# len = float(input("Enter the Lenght for the Measure of Area: "))
+# wid = float(input("Enter the width for the Measure of the Area: "))
+# print(len+wid)
+
+## Take an integer from the user and check whether it is even or odd.
+
+# num = int(input("Enter a Number to find it is Even or ODD:"))
+# if (num % 2 == 0):
+    # print("Even")
+# else:
+    # print("ODD")
+
+## Take two numbers from the user and display the largest number.
+n1 = float(input("Enter the first Number:"))
+n2 = float(input("Enter the Second Number:"))
+if(n1>n2):
+    print(f"{n1} is Large number.")
+elif (n1 = n2):
+    print("Both are equals.")
+else:
+    print(f"{n2} is Large number.")
