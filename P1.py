@@ -55,34 +55,44 @@
 
 ## Take marks of five subjects, calculate total marks, obtained marks, and percentage.
 
-num_subjects = 5
+# num_subjects = 5
 
-while True:
-    try:
-        marks_per_subject = int(input("Enter Your Marks per Subject: "))
-        if marks_per_subject > 0:
-            break
-        print("Marks per subject must be greater than 0! Please try again.")
-    except ValueError:
-        print("Invalid input! Please enter a whole number.")
+# while True:
+#     try:
+#         marks_per_subject = int(input("Enter Your Marks per Subject: "))
+#         if marks_per_subject > 0:
+#             break
+#         print("Marks per subject must be greater than 0! Please try again.")
+#     except ValueError:
+#         print("Invalid input! Please enter a whole number.")
 
-obtained_marks = 0.0
+# obtained_marks = 0.0
 
-for i in range(1, num_subjects + 1):
-    while True:
-        try:
-            score = float(input(f"Enter marks for Subject {i} (out of {marks_per_subject}): "))
-            if 0 <= score <= marks_per_subject:
-                obtained_marks += score
-                break
-            else:
-                print(f"Your Subject no.{i} Marks are incorrect! Please enter marks between 0 and {marks_per_subject}.")
-        except ValueError:
-            print("Invalid input! Please enter a valid number.")
+# for i in range(1, num_subjects + 1):
+#     while True:
+#         try:
+#             score = float(input(f"Enter marks for Subject {i} (out of {marks_per_subject}): "))
+#             if 0 <= score <= marks_per_subject:
+#                 obtained_marks += score
+#                 break
+#             else:
+#                 print(f"Your Subject no.{i} Marks are incorrect! Please enter marks between 0 and {marks_per_subject}.")
+#         except ValueError:
+#             print("Invalid input! Please enter a valid number.")
 
-total_marks = num_subjects * marks_per_subject
-percentage = (obtained_marks / total_marks) * 100
+# total_marks = num_subjects * marks_per_subject
+# percentage = (obtained_marks / total_marks) * 100
 
-print(f"\nTotal Marks: {total_marks}")
-print(f"Obtained Marks: {obtained_marks}")
-print(f"Percentage: {percentage:.2f}%")
+# print(f"\nTotal Marks: {total_marks}")
+# print(f"Obtained Marks: {obtained_marks}")
+# print(f"Percentage: {percentage:.2f}%")
+
+##Take temperature in Celsius and convert it into Fahrenheit.
+
+F = 0.0
+tem = float(input("Enter the Temperature in the Celsius to convert into the Fahrenheit:"))
+if(-273<=tem):
+    F = (tem * 9/5) + 32
+    print(f"Your Temperature in Fahrenheit is {F}F.")
+else:
+    print("Enter the Correct Temperature!")
