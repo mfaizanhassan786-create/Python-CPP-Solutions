@@ -17,7 +17,7 @@
 # print(len(msg))
 
 ## Indexing:
-
+## Code with Example:
 # print(msg[0:10])
 # print(msg[10:-1])
 
