@@ -43,11 +43,39 @@
     # print("ODD")
 
 ## Take two numbers from the user and display the largest number.
-n1 = float(input("Enter the first Number:"))
-n2 = float(input("Enter the Second Number:"))
-if(n1>n2):
-    print(f"{n1} is Large number.")
-elif (n1 = n2):
-    print("Both are equals.")
-else:
-    print(f"{n2} is Large number.")
+
+# n1 = float(input("Enter the first Number:"))
+# n2 = float(input("Enter the Second Number:"))
+# if(n1>n2):
+    # print(f"{n1} is Large number.")
+# elif (n1 == n2):
+    # print("Both are equals.")
+# else:
+    # print(f"{n2} is Large number.")
+
+## Take marks of five subjects, calculate total marks, obtained marks, and percentage.
+
+# total = float(input("Enter your total Marks:"))
+# for num in range (5):
+#     x = float(input(f"Enter Your Subject{num}:"))
+# sum = sum + x
+# print(f"Total Obtained Marks is {sum}")
+# total = float(input("Enter your total Marks:"))
+# percentage = sum/total
+# print(f"Your Percentage is {percentage}:")
+# print("Thank You Very Much!")
+
+num_subjects = 5
+marks_per_subject = int(input("Enter Your Marks per Subject:"))
+obtained_marks = 0.0
+
+for i in range(1, num_subjects + 1):
+    score = float(input(f"Enter marks for Subject {i} (out of {marks_per_subject}): "))
+    obtained_marks += score
+
+total_marks = num_subjects * marks_per_subject
+percentage = (obtained_marks / total_marks) * 100
+
+print(f"\nTotal Marks: {total_marks}")
+print(f"Obtained Marks: {obtained_marks}")
+print(f"Percentage: {percentage:.2f}%")
