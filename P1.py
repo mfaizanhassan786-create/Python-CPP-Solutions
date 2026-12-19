@@ -89,10 +89,10 @@
 
 ##Take temperature in Celsius and convert it into Fahrenheit.
 
-F = 0.0
-tem = float(input("Enter the Temperature in the Celsius to convert into the Fahrenheit:"))
-if(-273<=tem):
-    F = (tem * 9/5) + 32
-    print(f"Your Temperature in Fahrenheit is {F}F.")
-else:
-    print("Enter the Correct Temperature!")
+# F = 0.0
+# tem = float(input("Enter the Temperature in the Celsius to convert into the Fahrenheit:"))
+# if(-273<=tem):
+#     F = (tem * 9/5) + 32
+#     print(f"Your Temperature in Fahrenheit is {F}F.")
+# else:
+#     print("Enter the Correct Temperature!")
