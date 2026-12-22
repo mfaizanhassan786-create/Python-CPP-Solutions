@@ -99,7 +99,7 @@
 
 ## Take a number from the user and calculate its factorial using a loop.
 
-num = int(input("Enter a non-negative integer: "))
+# num = int(input("Enter a non-negative integer: "))
 
 # if num < 0:
 #     print("Factorial is not defined for negative numbers.")
@@ -108,3 +108,9 @@ num = int(input("Enter a non-negative integer: "))
 #     for i in range(1, num + 1):
 #         factorial = factorial * i
 #     print(f"The factorial of {num} is {factorial}")
+
+
+# Importance of Program Structure
+
+# Proper structure affects whether code compiles and runs correctly.
+# It helps maintain code and facilitates teamwork in development projects.
