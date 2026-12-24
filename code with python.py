@@ -66,3 +66,48 @@
 #     print(rev)
 # print(f'Reverse is : {rev}')
 
+
+# n = int(input('Enter the Numbers:'))
+# count = 0
+# while n > 0:
+#     count = count + 1
+#     n = n//10
+#     print(count)
+# print('The total numbers is: ',count)
+
+
+## Palindrome:
+
+# try:
+#     n = int(input('Enter the Numbers to \nFind it is Palindrome or not: '))
+#     temp = n
+#     rev = 0
+#     while n>0:
+#         digit = n % 10
+#         rev = rev * 10 + digit
+#         n =n //10
+#         # print(rev)
+#     if (temp == rev ):
+#         print('Palindrome!')
+#     else:
+#         print('Not Palindrome!')
+
+# except:
+#     print('Enter again correct integer datatype value.')
+
+
+## Armstrong:
+# try:
+#     n = int(input('Enter the Number to find it is Armstrong:'))
+#     temp = n
+#     total = 0
+#     while n>0:
+#         digit = n %10
+#         total = total + digit**3
+#         n = n // 10
+#     if (temp == total):
+#         print('Armstrong!')
+#     else:
+#         print('Not Armstrong!')
+# except:
+#     print('Enter again correct integer datatype value.')
