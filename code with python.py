@@ -216,3 +216,18 @@
 #         print("Enter the correct (Float or Interger) Marks!")
 
 # grade()
+
+# marks = float(input("Enter The Marks:"))
+# temp = marks 
+# def get_grade(marks):
+#     if marks >= 90:
+#         return "A+"
+#     elif marks >= 80:
+#         return "A"
+#     elif marks >= 50:
+#         return "Pass"
+#     else:
+#         return "Fail"
+
+# for marks in [temp]:
+#     print(marks, get_grade(marks))
