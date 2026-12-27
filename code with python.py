@@ -117,3 +117,40 @@
 #     s = 10 
 # # greet()
 # print(greet())
+
+
+# def greet(name):
+#     # print("Faizan")
+#     print("Hello", name)
+# greet("Ali")
+# greet("Faizan")
+
+# def check():
+#     try:
+#         num = int(input("Enter the number to Check\n Is it even or odd:"))
+#         if (num%2 == 0):
+#             print("Even Number!")
+#         else:
+#             print("Odd Number!")
+#     except:
+#         print("Enter the correct (intger) Number!")
+# check()
+
+# def check_even_odd(n):
+#     n = int(input("Enter the number"))
+#     if n % 2 == 0:
+#         return "Even"
+#     else:
+#         return "Odd"
+
+# for i in range(1, 11):
+#     print(i, check_even_odd(i))
+
+# def check():
+#     n = int(input("Enter the number"))
+#     for i in range(1, n+1):
+        # if(n%2 == 0):
+        #     print("Even!")
+        # else:
+        #     print("Odd!")
+# check()
