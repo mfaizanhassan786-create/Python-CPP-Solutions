@@ -111,3 +111,9 @@
 #         print('Not Armstrong!')
 # except:
 #     print('Enter again correct integer datatype value.')
+
+# def greet():
+#     # print("Hi, this is the funtion.")
+#     s = 10 
+# # greet()
+# print(greet())
