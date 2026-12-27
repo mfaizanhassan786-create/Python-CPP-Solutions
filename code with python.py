@@ -155,64 +155,64 @@
         #     print("Odd!")
 # check()
 
-def grade():
-    try:
-        marks = float(input("Enter Your marks to find the Grades:"))
+# def grade():
+#     try:
+#         marks = float(input("Enter Your marks to find the Grades:"))
 
-        if marks>=90:
-            print("A+")
-            if(marks>=95):
-                print("Excellent! with A+ Grade!")
-                if(marks>=98):
-                    print("Extraordanary!")
-                    if(marks >= 100):
-                        print("Greatest Marks!")
+#         if marks>=90:
+#             print("A+")
+#             if(marks>=95):
+#                 print("Excellent! with A+ Grade!")
+#                 if(marks>=98):
+#                     print("Extraordanary!")
+#                     if(marks >= 100):
+#                         print("Greatest Marks!")
 
-        elif marks>=80:
-            print("A")
-            if(marks>=85):
-                print("Very Nice with A Grate!")
+#         elif marks>=80:
+#             print("A")
+#             if(marks>=85):
+#                 print("Very Nice with A Grate!")
 
-                if(marks>=88):
-                    print("Great!")
+#                 if(marks>=88):
+#                     print("Great!")
 
-        elif marks>=70:
-            print("B")
-            if(marks>=75):
-                print("Nice You are Pass!")
-                if(marks>=78):
-                    print("Nice!")
+#         elif marks>=70:
+#             print("B")
+#             if(marks>=75):
+#                 print("Nice You are Pass!")
+#                 if(marks>=78):
+#                     print("Nice!")
 
-        elif marks>=60:
-            print("C")
-            if(marks>=65):
-                print("Pass!")
-                if(marks>=68):
-                    print("Good!")
+#         elif marks>=60:
+#             print("C")
+#             if(marks>=65):
+#                 print("Pass!")
+#                 if(marks>=68):
+#                     print("Good!")
 
-        elif marks>= 50:
-            print("D")
-            if(marks>=55):
-                print("Pass!")
-                if(marks>=58):
-                    print("Good!")
+#         elif marks>= 50:
+#             print("D")
+#             if(marks>=55):
+#                 print("Pass!")
+#                 if(marks>=58):
+#                     print("Good!")
 
-        elif marks>=40:
-            print("E")
-            if(marks>=45):
-                print("Pass!")
-                if(marks>=98):
-                    print("Ok Marks!")
+#         elif marks>=40:
+#             print("E")
+#             if(marks>=45):
+#                 print("Pass!")
+#                 if(marks>=98):
+#                     print("Ok Marks!")
 
-        elif (marks>33 and marks<=40):
-            print("E")
-            if marks>35:
-                print("Just Ok!")
+#         elif (marks>33 and marks<=40):
+#             print("E")
+#             if marks>35:
+#                 print("Just Ok!")
             
-        elif marks<=33:
-            print("Fail!")
+#         elif marks<=33:
+#             print("Fail!")
         
-    except:
-        print("Enter the correct (Float or Interger) Marks!")
+#     except:
+#         print("Enter the correct (Float or Interger) Marks!")
 
-grade()
+# grade()
