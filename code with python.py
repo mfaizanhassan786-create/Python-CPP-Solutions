@@ -245,3 +245,38 @@
 # for i in range(1, 21):
 #     if is_prime(i):
 #         print(i, "is Prime Number! ")
+
+
+# def calculate_grade(marks):
+
+#     if marks >= 90:
+#         return "A+"
+#     elif marks >= 80:
+#         return "A"
+#     elif marks >= 70:
+#         return "B"
+#     elif marks >= 60:
+#         return "C"
+#     elif marks >= 50:
+#         return "D"
+#     else:
+#         return "Fail"
+
+
+# while True:
+
+#     name = input("\nEnter student name (or exit): ")
+
+#     if name.lower() == "exit":
+#         break
+
+#     marks = int(input("Enter marks: "))
+
+#     if marks < 0 or marks > 100:
+#         print("Invalid marks!")
+#         continue
+
+#     grade = calculate_grade(marks)
+
+#     print("Student:", name)
+#     print("Grade:", grade)
