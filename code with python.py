@@ -282,56 +282,88 @@
 #     print("Grade:", grade)
 
 
-def calculator(a, b, operator):
+# def calculator(a, b, operator):
 
-    if operator == "+":
-        return a + b
+#     if operator == "+":
+#         return a + b
 
-    elif operator == "-":
-        return a - b
+#     elif operator == "-":
+#         return a - b
 
-    elif operator == "*":
-        return a * b
+#     elif operator == "*":
+#         return a * b
 
-    elif operator == "/":
+#     elif operator == "/":
 
-        if b != 0:
-            return a / b
-        else:
-            return "Cannot divide by zero!"
+#         if b != 0:
+#             return a / b
+#         else:
+#             return "Cannot divide by zero!"
 
-    else:
-        return "Invalid operator!"
+#     else:
+#         return "Invalid operator!"
 
 
-while True:
+# while True:
 
-    print("\n1. Addition")
-    print("2. Subtraction")
-    print("3. Multiplication")
-    print("4. Division")
-    print("5. Exit")
+#     print("\n1. Addition")
+#     print("2. Subtraction")
+#     print("3. Multiplication")
+#     print("4. Division")
+#     print("5. Exit")
 
-    choice = input("Choose option: ")
+#     choice = input("Choose option: ")
 
-    if choice == "5":
-        print("Calculator Closed!")
-        break
+#     if choice == "5":
+#         print("Calculator Closed!")
+#         break
 
-    if choice not in ["1", "2", "3", "4"]:
-        print("Invalid choice!")
-        continue
+#     if choice not in ["1", "2", "3", "4"]:
+#         print("Invalid choice!")
+#         continue
 
-    a = float(input("Enter first number: "))
-    b = float(input("Enter second number: "))
+#     a = float(input("Enter first number: "))
+#     b = float(input("Enter second number: "))
 
-    operators = {
-        "1": "+",
-        "2": "-",
-        "3": "*",
-        "4": "/"
-    }
+#     operators = {
+#         "1": "+",
+#         "2": "-",
+#         "3": "*",
+#         "4": "/"
+#     }
 
-    result = calculator(a, b, operators[choice])
+#     result = calculator(a, b, operators[choice])
 
-    print("Result:", result)
+#     print("Result:", result)
+
+
+
+# import random
+
+# def guessing_game(secret, guess):
+
+#     if guess < secret:
+#         return "Too Low!"
+
+#     elif guess > secret:
+#         return "Too High!"
+
+#     else:
+#         return "Correct! You Won!"
+
+
+# secret_number = random.randint(1, 50)
+# attempts = 0
+
+# while True:
+
+#     guess = int(input("Guess a number (1-50): "))
+#     attempts += 1
+
+#     result = guessing_game(secret_number, guess)
+
+#     print(result)
+
+#     if guess == secret_number:
+#         print("Attempts:", attempts)
+#         break
