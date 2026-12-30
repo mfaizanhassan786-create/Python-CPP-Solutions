@@ -368,37 +368,39 @@
 #         print("Attempts:", attempts)
 #         break
 
-def calculate_bill(total):
-
-    if total >= 10000:
-        discount = total * 0.20
-
-    elif total >= 5000:
-        discount = total * 0.10
-
-    else:
-        discount = 0
-
-    return total - discount
 
 
-total = 0
+# def calculate_bill(total):
 
-while True:
+#     if total >= 10000:
+#         discount = total * 0.20
 
-    price = float(input("Enter product price (0 to finish): "))
+#     elif total >= 5000:
+#         discount = total * 0.10
 
-    if price == 0:
-        break
+#     else:
+#         discount = 0
 
-    elif price < 0:
-        print("Invalid price!")
-        continue
+#     return total - discount
 
-    total += price
 
-final_bill = calculate_bill(total)
+# total = 0
 
-print("\nTotal:", total)
-print("Final Bill:", final_bill)
-print("You Saved:", total - final_bill)
+# while True:
+
+#     price = float(input("Enter product price (0 to finish): "))
+
+#     if price == 0:
+#         break
+
+#     elif price < 0:
+#         print("Invalid price!")
+#         continue
+
+#     total += price
+
+# final_bill = calculate_bill(total)
+
+# print("\nTotal:", total)
+# print("Final Bill:", final_bill)
+# print("You Saved:", total - final_bill)
