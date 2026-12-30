@@ -404,3 +404,35 @@
 # print("\nTotal:", total)
 # print("Final Bill:", final_bill)
 # print("You Saved:", total - final_bill)
+
+
+def calculate_salary(hours, rate):
+
+    if hours > 40:
+        overtime = hours - 40
+        salary = (40 * rate) + (overtime * rate * 1.5)
+
+    else:
+        salary = hours * rate
+
+    return salary
+
+
+while True:
+
+    name = input("\nEnter employee name (exit to stop): ")
+
+    if name.lower() == "exit":
+        break
+
+    hours = float(input("Enter working hours: "))
+    rate = float(input("Enter hourly rate: "))
+
+    if hours < 0 or rate < 0:
+        print("Invalid input!")
+        continue
+
+    salary = calculate_salary(hours, rate)
+
+    print("Employee:", name)
+    print("Salary:", salary)
