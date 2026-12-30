@@ -25,7 +25,7 @@
 # except:
 #     print('Enter again correct integer datatype value.')
 
-# the sum of the n number 
+# ## the sum of the n number 
 
 # try:
 #     n = int(input('Enter the Number:'))
@@ -37,7 +37,7 @@
 #     print('Enter again correct integer datatype value.')
 
 # for i in range(1, 21, 2):
-    # print(i)
+#     print(i)
 
 # try:
 #     n1 = int(input('Enter the table no. '))
@@ -76,7 +76,7 @@
 # print('The total numbers is: ',count)
 
 
-## Palindrome:
+# # Palindrome:
 
 # try:
 #     n = int(input('Enter the Numbers to \nFind it is Palindrome or not: '))
@@ -96,7 +96,7 @@
 #     print('Enter again correct integer datatype value.')
 
 
-## Armstrong:
+# # Armstrong:
 # try:
 #     n = int(input('Enter the Number to find it is Armstrong:'))
 #     temp = n
@@ -149,10 +149,10 @@
 # def check():
 #     n = int(input("Enter the number"))
 #     for i in range(1, n+1):
-        # if(n%2 == 0):
-        #     print("Even!")
-        # else:
-        #     print("Odd!")
+#         if(n%2 == 0):
+#             print("Even!")
+#         else:
+#             print("Odd!")
 # check()
 
 # def grade():
@@ -438,37 +438,37 @@
 #     print("Salary:", salary)
 
 
-def check_answer(user_answer, correct_answer):
+# def check_answer(user_answer, correct_answer):
 
-    if user_answer.lower() == correct_answer.lower():
-        return 1
-    else:
-        return 0
+#     if user_answer.lower() == correct_answer.lower():
+#         return 1
+#     else:
+#         return 0
 
 
-questions = [
-    ("What is the capital of Pakistan?", "Islamabad"),
-    ("Which language are we learning?", "Python"),
-    ("What is 5 + 5?", "10"),
-    ("Which keyword creates a function?", "def"),
-    ("What does CPU stand for?", "Central Processing Unit")
-]
+# questions = [
+#     ("What is the capital of Pakistan?", "Islamabad"),
+#     ("Which language are we learning?", "Python"),
+#     ("What is 5 + 5?", "10"),
+#     ("Which keyword creates a function?", "def"),
+#     ("What does CPU stand for?", "Central Processing Unit")
+# ]
 
-score = 0
+# score = 0
 
-for question, answer in questions:
+# for question, answer in questions:
 
-    print("\n", question)
+#     print("\n", question)
 
-    user_answer = input("Your answer: ")
+#     user_answer = input("Your answer: ")
 
-    score += check_answer(user_answer, answer)
+#     score += check_answer(user_answer, answer)
 
-print("\nFinal Score:", score, "/", len(questions))
+# print("\nFinal Score:", score, "/", len(questions))
 
-if score == 5:
-    print("Excellent!")
-elif score >= 3:
-    print("Good Job!")
-else:
-    print("Keep Practicing!")
+# if score == 5:
+#     print("Excellent!")
+# elif score >= 3:
+#     print("Good Job!")
+# else:
+#     print("Keep Practicing!")
