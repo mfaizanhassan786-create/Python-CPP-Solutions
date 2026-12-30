@@ -436,3 +436,39 @@
 
 #     print("Employee:", name)
 #     print("Salary:", salary)
+
+
+def check_answer(user_answer, correct_answer):
+
+    if user_answer.lower() == correct_answer.lower():
+        return 1
+    else:
+        return 0
+
+
+questions = [
+    ("What is the capital of Pakistan?", "Islamabad"),
+    ("Which language are we learning?", "Python"),
+    ("What is 5 + 5?", "10"),
+    ("Which keyword creates a function?", "def"),
+    ("What does CPU stand for?", "Central Processing Unit")
+]
+
+score = 0
+
+for question, answer in questions:
+
+    print("\n", question)
+
+    user_answer = input("Your answer: ")
+
+    score += check_answer(user_answer, answer)
+
+print("\nFinal Score:", score, "/", len(questions))
+
+if score == 5:
+    print("Excellent!")
+elif score >= 3:
+    print("Good Job!")
+else:
+    print("Keep Practicing!")
