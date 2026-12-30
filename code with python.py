@@ -472,3 +472,54 @@
 #     print("Good Job!")
 # else:
 #     print("Keep Practicing!")
+
+
+def library(books, choice, book_name):
+
+    if choice == "1":
+
+        if book_name in books:
+            books.remove(book_name)
+            return "Book Borrowed Successfully!"
+
+        else:
+            return "Book Not Available!"
+
+    elif choice == "2":
+
+        if book_name not in books:
+            books.append(book_name)
+            return "Book Returned Successfully!"
+
+        else:
+            return "Book Already Available!"
+
+
+books = ["Python", "C++", "Java", "AI"]
+
+while True:
+
+    print("\n--- LIBRARY SYSTEM ---")
+    print("1. Borrow Book")
+    print("2. Return Book")
+    print("3. View Books")
+    print("4. Exit")
+
+    choice = input("Choose option: ")
+
+    if choice == "4":
+        break
+
+    elif choice == "3":
+        print("Available Books:", books)
+        continue
+
+    elif choice not in ["1", "2"]:
+        print("Invalid Choice!")
+        continue
+
+    book_name = input("Enter book name: ")
+
+    message = library(books, choice, book_name)
+
+    print(message)
