@@ -527,11 +527,7 @@
 
 def check_password(password):
     n = input("Enter the Password:")
-    if password == n:
-    # if password == "Python123":
-        return True
-    else:
-        return False
+    return password == n
 
 
 attempts = 3
