@@ -524,3 +524,30 @@
 
 #     print(message)
 
+
+def check_password(password):
+    n = input("Enter the Password:")
+    if password == n:
+    # if password == "Python123":
+        return True
+    else:
+        return False
+
+
+attempts = 3
+
+while attempts > 0:
+
+    password = input("Enter password: ")
+
+    if check_password(password):
+        print("Access Granted!")
+        break
+
+    else:
+        attempts -= 1
+        print("Wrong Password!")
+        print("Attempts Left:", attempts)
+
+if attempts == 0:
+    print("Account Locked!")
