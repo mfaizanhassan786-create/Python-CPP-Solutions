@@ -525,25 +525,25 @@
 #     print(message)
 
 
-def check_password(password):
-    n = input("Enter the Password:")
-    return password == n
+# def check_password(password):
+#     n = input("Enter the Password:")
+#     return password == n
 
 
-attempts = 3
+# attempts = 3
 
-while attempts > 0:
+# while attempts > 0:
 
-    password = input("Enter password: ")
+#     password = input("Enter password: ")
 
-    if check_password(password):
-        print("Access Granted!")
-        break
+#     if check_password(password):
+#         print("Access Granted!")
+#         break
 
-    else:
-        attempts -= 1
-        print("Wrong Password!")
-        print("Attempts Left:", attempts)
+#     else:
+#         attempts -= 1
+#         print("Wrong Password!")
+#         print("Attempts Left:", attempts)
 
-if attempts == 0:
-    print("Account Locked!")
+# if attempts == 0:
+#     print("Account Locked!")
