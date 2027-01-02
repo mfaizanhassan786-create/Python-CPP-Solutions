@@ -586,3 +586,7 @@ def run_generator() -> None:
     length = ask_length()
     password = generate_password(length)
     print(f"Generated password: {password}")
+
+
+if __name__ == "__main__":
+    run_generator()
