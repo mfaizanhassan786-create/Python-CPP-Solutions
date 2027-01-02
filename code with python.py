@@ -547,3 +547,42 @@
 
 # if attempts == 0:
 #     print("Account Locked!")
+
+
+import secrets
+import string
+
+
+def generate_password(length: int) -> str:
+    if length < 4:
+        raise ValueError("Password length must be at least 4.")
+
+    groups = [
+        string.ascii_uppercase,
+        string.ascii_lowercase,
+        string.digits,
+        "!@#$%^&*()-_=+",
+    ]
+    all_chars = "".join(groups)
+
+    chars = [secrets.choice(group) for group in groups]
+    chars += [secrets.choice(all_chars) for _ in range(length - len(groups))]
+    secrets.SystemRandom().shuffle(chars)
+    return "".join(chars)
+
+
+def ask_length(min_len: int = 4, max_len: int = 64) -> int:
+    while True:
+        try:
+            value = int(input(f"Password length ({min_len}-{max_len}): "))
+            if min_len <= value <= max_len:
+                return value
+            print(f"Enter a number between {min_len} and {max_len}.")
+        except ValueError:
+            print("Please enter a whole number.")
+
+
+def run_generator() -> None:
+    length = ask_length()
+    password = generate_password(length)
+    print(f"Generated password: {password}")
